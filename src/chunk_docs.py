@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 
 PROC = Path("data/processed")
-MAX_CHARS = 1500  # split an article if it is longer than this
+MAX_CHARS = 500  # split an article if it is longer than this
 
 DOCS = {
     "Labour_law_eng_clean.txt": ("UAE Labour Law (Decree-Law 33/2021)", "en"),
